@@ -1,5 +1,5 @@
 ## Milestone 0.1.0
-- [ ] Documentation, Milestones, Tasks
+- [x] Documentation, Milestones, Tasks
 - [ ] Add and setup Makefile, Dockerfile with dependencies
 - [ ] Add travis CI, codecov.io
 - [ ] Prepare the service configuration from environment
