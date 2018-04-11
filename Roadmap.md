@@ -10,7 +10,7 @@
 
 ## Milestone v0.2
 - [ ] Add docker compose
-- [ ] Add helm charts
+- [ ] Prepare database container
 - [ ] Add signals handler
 
 ## Milestone v0.3
