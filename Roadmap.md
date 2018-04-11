@@ -3,15 +3,14 @@
 - [x] Add packages structure
 - [x] Add and setup Makefile, Dockerfile with dependencies
 - [x] Prepare the service configuration from environment
-- [ ] Add travis CI, codecov.io
-- [ ] Prepare router interface
-- [ ] Add health checks
+- [x] Add travis CI, codecov.io
+- [x] Add health checks
+- [x] Add logger
+- [x] Add info handler
 
 ## Milestone v0.2
 - [ ] Add docker compose
 - [ ] Add helm charts
-- [ ] Add logger
-- [ ] Add info handler
 - [ ] Add signals handler
 
 ## Milestone v0.3
