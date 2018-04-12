@@ -12,6 +12,7 @@
 - [x] Add docker compose
 - [x] Prepare database container
 - [ ] Add database connector
+- [ ] Add database scheme migration
 
 ## Milestone v0.3
 - [ ] Integrate versioned backer package
