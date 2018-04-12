@@ -11,14 +11,14 @@
 ## Milestone v0.2
 - [ ] Add docker compose
 - [ ] Prepare database container
-- [ ] Add signals handler
+- [ ] Add database connector
 
 ## Milestone v0.3
-- [ ] Add database connector
 - [ ] Integrate versioned backer package
 - [ ] Add player handlers
 - [ ] Add tournament handlers
 - [ ] Add service/engine handlers
+- [ ] Add signals handler
 
 ## Milestone v0.4
 - [ ] Unit tests for REST API
