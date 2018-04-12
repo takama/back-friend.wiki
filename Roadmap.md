@@ -9,8 +9,8 @@
 - [x] Add info handler
 
 ## Milestone v0.2
-- [ ] Add docker compose
-- [ ] Prepare database container
+- [x] Add docker compose
+- [x] Prepare database container
 - [ ] Add database connector
 
 ## Milestone v0.3
