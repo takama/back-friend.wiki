@@ -15,10 +15,10 @@
 - [x] Add database scheme migration
 
 ## Milestone v0.3
-- [ ] Integrate versioned backer package
-- [ ] Add player handlers
+- [x] Integrate versioned backer package
+- [x] Add player handlers
 - [ ] Add tournament handlers
-- [ ] Add service/engine handlers
+- [x] Add service/engine handlers
 - [ ] Add signals handler
 
 ## Milestone v0.4
