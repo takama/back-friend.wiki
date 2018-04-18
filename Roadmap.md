@@ -17,12 +17,12 @@
 ## Milestone v0.3
 - [x] Integrate versioned backer package
 - [x] Add player handlers
-- [ ] Add tournament handlers
+- [x] Add tournament handlers
 - [x] Add service/engine handlers
-- [ ] Add signals handler
+- [x] Unit tests for REST API
 
 ## Milestone v0.4
-- [ ] Unit tests for REST API
+- [ ] Add signals handler
 - [ ] Load testing
 - [ ] Tune CI/CD pipelines
 
